@@ -24,8 +24,3 @@ DEPENDENCIES
         @GraphicsLibraries-Main:Graphite2>=1.3.14
         @BaseLibraries-Main:Libev>=4.33.0
         @Fonts-Main:Dejavu-Lgc-Fonts-Ttf>=2.37.0
-KERNELDEPENDENCIES
-OPTIONS
-UNIQUEDEPENDENCIES
-OPTIONGROUPS
-ALLOWCODEPENDENCIES
