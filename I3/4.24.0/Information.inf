@@ -9,6 +9,7 @@ DESCRIPTION
 WEBSITE
     https://i3wm.org
 DEPENDENCIES
+    @ProgrammingTools-Main:Meson>=1.6.0
     @XorgBase-Main:Libxcb>=1.14.0
     @GraphicsLibraries-Main:Startup-Notification>=0.12.0
     @XorgBase-Main:Xcb-Util-Cursor>=0.1.3
